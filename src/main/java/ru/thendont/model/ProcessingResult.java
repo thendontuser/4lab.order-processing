@@ -1,4 +1,3 @@
 package ru.thendont.model;
 
-public class ProcessingResult {
-}
+public record ProcessingResult(long orderId, boolean accepted, double amount) { }
